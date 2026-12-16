@@ -21,8 +21,8 @@ oversized or malicious response from exhausting a 1 GB board.
   stored or rendered; the CSP has no `script-src 'unsafe-inline'`, so even a
   sanitizer miss cannot execute. `img-src`/`media-src` allow any https origin
   because feed bodies embed publisher-hosted media, and stripping it would gut the
-  reader; nothing else may be loaded cross-origin, and `connect-src` stays
-  `'self'`.
+  reader. Stylesheets and fonts may also come from Google Fonts. Nothing else may
+  be loaded cross-origin, and `connect-src` stays `'self'`.
 
 - **Outbound fetches.** Feed and article fetches go through a shared client with
   a 10 s connect and 60 s total timeout, and response bodies are size-capped so
@@ -50,10 +50,10 @@ oversized or malicious response from exhausting a 1 GB board.
 
 ## Secrets
 
-Secrets are injected at runtime via env, never baked into images or committed:
-`SESSION_KEY` (from the 1Password `rosso` item via keel's sealed env). `.env`,
-`*.db*` and data dirs are gitignored; `.env.example` holds placeholders only. The
-container runs as UID 1000.
+rosso holds no secrets, because the proxy handles sign-in and Ollama is called
+without a key. Settings come from env at runtime. `.env`, `*.db*` and data dirs are
+gitignored, and `.env.example` holds no credentials. The container runs as UID
+1000.
 
 ## Accepted risks
 
@@ -81,5 +81,5 @@ are secured.
 
 ## Reporting
 
-This is a personal project. Flag an issue privately to the maintainer rather than
+rosso is a personal project. Flag an issue privately to the maintainer rather than
 opening a public issue with exploit detail.

@@ -1042,13 +1042,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"clsx@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "clsx@npm:2.1.1"
-  checksum: 10c0/c4c8eb865f8c82baab07e71bfa8897c73454881c4f99d6bc81585aecd7c441746c1399d08363dc096c550cceaf97bd4ce1e8854e1771e9998d9f94c4fe075839
-  languageName: node
-  linkType: hard
-
 "compare-versions@npm:^6.1.1":
   version: 6.1.1
   resolution: "compare-versions@npm:6.1.1"
@@ -2301,7 +2294,7 @@ __metadata:
     eslint: "npm:^10.17.0"
     prettier: "npm:^3.10.3"
     prettier-plugin-svelte: "npm:^4.2.0"
-    svelte: "npm:^5.61.1"
+    svelte: "npm:^5.63.0"
     svelte-check: "npm:^4.8.0"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.76.0"
@@ -2422,9 +2415,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:^5.61.1":
-  version: 5.61.1
-  resolution: "svelte@npm:5.61.1"
+"svelte@npm:^5.63.0":
+  version: 5.63.0
+  resolution: "svelte@npm:5.63.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -2433,7 +2426,6 @@ __metadata:
     acorn: "npm:^8.18.0"
     aria-query: "npm:5.3.1"
     axobject-query: "npm:^4.1.0"
-    clsx: "npm:^2.1.1"
     devalue: "npm:^6.0.4"
     esm-env: "npm:^1.2.1"
     esrap: "npm:^2.4.2"
@@ -2441,7 +2433,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c0/f96550719feb17142e2a870d12cb9963b428bbc2333685f0c66299a06da3a5700bc5a202904a33acd8d32518bf19805747b4223e0dc39ed73064e781aa59c1a1
+  checksum: 10c0/8f7ee0d5b1e4c008d5a27931550a3c6fb5f89662f48e0abce6643e9a9719928dc3db8985f7b10a5e4666855e297550a9f044545ef1f41bd2ee840615d298b2ad
   languageName: node
   linkType: hard
 
